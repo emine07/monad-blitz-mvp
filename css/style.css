@@ -1,0 +1,57 @@
+* { box-sizing: border-box; 
+font-family: system-ui, sans-serif; }
+
+body 
+{ max-width: 720px; 
+margin: 0 auto; 
+padding: 20px; 
+background: #0f1117; 
+color: #f3f4f6; }
+
+header 
+{ display: flex; 
+justify-content: space-between;
+align-items: center; 
+margin-bottom: 24px; 
+border-bottom: 1px solid #262936;
+padding-bottom: 12px; }
+
+button 
+{ background: #836ef9;
+color: white;
+border: none;
+padding: 10px 16px; 
+border-radius: 8px;
+cursor: pointer; 
+font-weight: 600; }
+
+button:disabled { 
+    opacity: 0.5; 
+    cursor: not-allowed; }
+
+.card 
+{ background: #1a1d29; 
+padding: 20px; 
+border-radius: 12px; 
+margin-bottom: 24px; }
+
+input, textarea 
+{ width: 100%; 
+    padding: 10px; 
+    margin-bottom: 12px; 
+    border-radius: 8px; 
+    border: 1px solid #2e3346; 
+    background: #0f1117; 
+    color: white; }
+.idea-item { background: #1a1d29; 
+    padding: 16px; 
+    border-radius: 10px; 
+    margin-bottom: 12px; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; }
+.meta { font-size: 12px; color: #9ca3af; }
+#status-msg { 
+    font-size: 14px; 
+    color: #a78bfa; 
+    margin-top: 8px; }

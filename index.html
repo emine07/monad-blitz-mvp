@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monad Idea Board</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Ethers.js v6 CDN -->
+  <script src="https://cloudflare.com"></script>
+</head>
+<body>
+  <header>
+    <h1>Monad Idea Board</h1>
+    <div>
+      <span id="wallet-address">Cüzdan Bağlı Değil</span>
+      <button id="connect-btn">Cüzdan Bağla</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Yeni Fikir Paylaş</h2>
+      <form id="idea-form">
+        <input type="text" id="idea-title" placeholder="Fikir başlığı..." required />
+        <textarea id="idea-desc" placeholder="Kısa açıklama..." required></textarea>
+        <button type="submit" id="submit-btn">Zincire Kaydet</button>
+      </form>
+      <p id="status-msg"></p>
+    </section>
+
+    <section>
+      <h2>Paylaşılan Fikirler</h2>
+      <div id="ideas-list">Henüz fikir yüklenmedi.</div>
+    </section>
+  </main>
+
+  <script src="js/wallet.js"></script>
+  <script src="js/contract.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
