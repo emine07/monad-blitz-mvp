@@ -78,9 +78,9 @@ async function handleVote(id) {
   }
 
   try {
-    statusMsg.textContent = "Oy işlemi onaylanıyor...";
+    statusMsg.textContent = "Oy işlemi (0.001 MON) onaylanıyor...";
     const contract = getContract(true);
-    const tx = await contract.voteIdea(id);
+    const tx = await contract.voteIdea(id, { value: ethers.parseEther("0.001") });
     await tx.wait();
     statusMsg.textContent = "Oyunuz kaydedildi!";
     await loadIdeas();
